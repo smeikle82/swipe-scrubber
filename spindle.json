@@ -1,0 +1,18 @@
+{
+  "version": "1.0.6",
+  "name": "Swipe Scrubber - Thanatos Edition",
+  "identifier": "swipe_scrubber",
+  "author": "Thanatos",
+  "github": "https://github.com/smeikle82/swipe-scrubber",
+  "homepage": "https://github.com/smeikle82/swipe-scrubber",
+  "description": "Swipe Scrubber with optional historical SimTracker cleanup (local modified build)",
+  "permissions": [
+    "chat_mutation",
+    "chats",
+    "generation"
+  ],
+  "entry_backend": "dist/backend.js",
+  "entry_frontend": "dist/frontend.js",
+  "minimum_lumiverse_version": "1.6.0",
+  "dev_mode": false
+}
