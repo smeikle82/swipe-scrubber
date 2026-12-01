@@ -2,6 +2,14 @@
 Cleans up unneeded swipes - a Lumiverse extention inspired by Avilnetro's indispensable ['All But This Swipe' SillyTavern Extension](https://github.com/Avilnetro/all-but-this-swipe). 
 
 
+## Attribution and Disclaimer
+
+**Swipe Scrubber – Thanatos Edition** is an independently maintained, modified version of [SwipeScrubber by Targren](https://codeberg.org/targren/SwipeScrubber). All credit for the original extension and its foundational work belongs to Targren.
+
+This project adds custom functionality and compatibility fixes for Lumiverse. It is not an official upstream release, and the modifications are maintained by Thanatos. Please direct issues specific to this edition to this repository.
+
+The original MIT license and copyright notice are preserved in [LICENSE.md](LICENSE.md).
+
 <div style="text-align: center; border: 1px solid #f39c12; padding: 12px; background: #fff3cd; color: black;">
 <strong>⚠️ Warning:</strong> 
 <p>
